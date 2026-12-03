@@ -44,12 +44,17 @@ cp -r skills/<skill-name> ~/.claude/skills/    # personal, all projects
 cp -r skills/<skill-name> .claude/skills/      # this project only
 ```
 
-For Claude Desktop, zip the skill directory's contents and upload the zip under Settings,
-Capabilities, Skills:
+For Claude Desktop, zip the skill directory itself, so the zip holds `<skill-name>/SKILL.md`
+like the release zips do, and upload it under Settings, Capabilities, Skills:
 
 ```bash
-cd skills/<skill-name> && zip -r ../../<skill-name>.zip .
+cd skills && zip -r ../<skill-name>.zip <skill-name>
 ```
+
+## Independence
+
+This is my own project. It isn't made, endorsed or supported by Anthropic. Claude is a trademark
+of Anthropic.
 
 ## Licence
 
